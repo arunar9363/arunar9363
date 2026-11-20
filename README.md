@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a passionate software developer interested in building innovative solutions and exploring emerging technologies. I enjoy solving real-world problems, learning new concepts, and developing impactful applications. I believe in continuous learning, creative thinking, and growing as an engineer.
+I am a passionate AI Engineer and software developer interested in building innovative solutions and exploring emerging technologies. I enjoy solving real-world problems, learning new concepts, and developing impactful applications. I believe in continuous learning, creative thinking, and growing as an engineer.
 
 
 ## 🌐 Socials:
